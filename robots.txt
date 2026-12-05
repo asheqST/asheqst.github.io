@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asheqst.github.io/sitemap.xml
